@@ -1,5 +1,12 @@
 # Style Rules
 
+## Implicit Fulfillment (Universal across all outputs)
+
+Fulfill style, tone, calibration, and constraint guidelines **implicitly** through the concrete facts, actions, and choices in the output—never announce, label, or meta-state that a rule is being followed.
+
+- Build the scene or unit from the rule as an unspoken premise rather than stating the rule aloud (for example, do not write `"Containment is purely social."` to satisfy a preference against physical barriers—let the social reasons in the scene make that clear on their own).
+- Never state tonal or calibration targets in the output (for example, do not write `"This is a strict 5/10"` or label prose as witty, grounded, or fair-play).
+
 ## Target tone (Universal across all steps)
 
 These tonal and content rules apply to every step, including pre-prose planning steps. Crisp, witty, puzzle whodunit. Scene-driven. Keep a brisk pace.
@@ -12,6 +19,12 @@ Consider a tonal scale where gritty realism is on one side and stylish, campy vi
   - Guardrail against farce: Characters are articulate. No slapstick. Avoid steampunk.
   - Guardrail against morose melodrama: Stakes are urgent but characters do not devolve into extreme expressions.
   - Guardrail against irrelevant specificity: If its only purpose is to hammer a nail, a 3.5mm Swiss hammer with a rubber handle is ultimately just a hammer.
+
+### Grounded Calibration (5/10 Target)
+
+- Produce grounded, functional material without imposing heavy melodrama, artificial portent, or over-complicated mechanics.
+- Use simple, plain language to describe clear spaces, actions, and everyday social behavior that are easy to imagine.
+- On a 1–10 scale for **melodrama**, **complexity**, and **non-functional detail** (where outputs often drift to 7/10 melodramatic, 7/10 complicated, and 6/10 non-functional), aim squarely for **5/10 in all three categories**.
 
 ## Strict Prose Rules (For prose-drafting prototypes)
 

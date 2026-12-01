@@ -10,11 +10,6 @@ State events in order in a matter-of-fact, simple outline.
 - **Word-count allocation:** Spend **100–150 words** on the overall deduction concept and summary (the big-picture logic of what the clue chain proves and how the reader experiences the puzzle), and **up to 50–60 words** on each of the 3 detail subsections below.
 - **Length cap:** 200–300 words total (bulk of the word count for the big-picture view, smaller portion for the details).
 
-## Grounded Calibration (5/10 Target)
-- Produce grounded, intuitive clue chains without imposing heavy melodrama, esoteric trivia, or over-complicated forensics.
-- Use simple, plain language to describe functional observations and everyday reasoning that are easy to imagine.
-- On a 1–10 scale for **melodrama**, **complexity**, and **non-functional detail** (where outputs often drift to 7/10 melodramatic, 7/10 complicated, and 6/10 non-functional), aim squarely for **5/10 in all three categories**.
-
 ## Fixed Inputs
 - `1_harness/01_project.md`
 - `1_harness/02_goals.md`

@@ -1,0 +1,11 @@
+# The Garrick Playhouse
+
+## Bounded Location Concept
+
+The Garrick Playhouse is a neighborhood theater of polite reputation and stubbornly provocative taste, containing a lobby with a bar, a grand staircase, a single auditorium, and a backstage behind its curtain. Tonight’s crowd gathers for *The Hound of the Baskervilles*, drawn as much by the leading man’s recent political scandal, earned while defending the house’s anti-war plays, as by Conan Doyle. Cast, stagehands, director, and audience share one evening under its roof. Once the curtain rises, theatrical etiquette seals the building more firmly than any lock. Audiences do not walk out mid-act, and actors do not abandon a live stage. When an offstage gunshot kills Sherlock’s actor, the crowd applauds the effect. Suspecting the killer sits in the auditorium and will vanish into the lobby at curtain call, Watson’s rattled actor keeps the play moving, holding everyone inside until the final bow.
+
+## Sample Zone Profile: Stage-Right Wings
+
+- **Role & Layout:** The stage-right wings serve as the holding pen between dressing rooms and spotlight. A curtain shields the space from the seats, while a prop table, a folding chair, a rope rail, and a wooden staircase to the balcony line the brick wall. A corridor at the rear leads past the dressing rooms toward the lobby, giving backstage traffic its sole route to the front of the house.
+- **Occupant Dynamics:** Actors linger beside the prop table before cues, trading quiet boasts or smoothing costumes while pretending not to listen to the stage. Stagehands weave past with flats and lanterns, treating performers like fragile furniture. The director hovers near the curtain edge with a prompt script, tracking every line against the afternoon rehearsal. Nobody lingers idly once the curtain lifts, since standing in the wrong spot invites a hiss from the crew.
+- **Observation & Clues:** Routine movement here turns small breaks from rehearsal into plain evidence. Bare floorboards creak under a hurried stride, and the rope rail rattles whenever someone brushes past in the dark. A prop left untouched on the table, a cue missed after the gunshot, or a glimpse through the curtain gap of an empty aisle seat lets Watson spot who stepped out of sequence without needing any specialist skill.

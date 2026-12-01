@@ -8,11 +8,6 @@ Translate chronological list of events into a reader-facing sequence of scenes (
 - **Word-count allocation:** Spend **100–150 words** on the overall sequence overview and summary (how the 2–3 scenes build momentum from normal arrival to discovery), and **up to 70–80 words** on each individual scene breakdown below.
 - **Length cap:** 250–350 words total (bulk of the word count for the big-picture view, smaller portion for the per-scene details).
 
-## Grounded Calibration (5/10 Target)
-- Produce grounded, functional scene progressions without imposing heavy melodrama, artificial thematic portent, or convoluted staging.
-- Use simple, plain language to describe clear scene actions and social situations that are easy to imagine.
-- On a 1–10 scale for **melodrama**, **complexity**, and **non-functional detail** (where outputs often drift to 7/10 melodramatic, 7/10 complicated, and 6/10 non-functional), aim squarely for **5/10 in all three categories**.
-
 ## Fixed Inputs
 - `1_harness/01_project.md`
 - `1_harness/02_goals.md`

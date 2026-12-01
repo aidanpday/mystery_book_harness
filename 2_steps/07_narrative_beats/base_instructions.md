@@ -8,11 +8,6 @@ Expand a single scene within the scene list into a complete sequence of concrete
 - **Word-count allocation:** Spend **100–150 words** on the overall Scene Setup & Summary (the big-picture view of the scene's purpose, starting state, main events, and what shifts by the end), and **up to 150–200 words total** across the ordered Story Beats and Next Hook.
 - **Length cap:** 250–350 words total (bulk of the word count for the big-picture view, concise entries for the individual beats).
 
-## Grounded Calibration (5/10 Target)
-- Produce grounded, natural interpersonal beats without imposing heavy melodrama or over-complicated machinations.
-- Use simple, plain language to describe functional actions, clear questions, and everyday social friction that are easy to imagine.
-- On a 1–10 scale for **melodrama**, **complexity**, and **non-functional detail** (where outputs often drift to 7/10 melodramatic, 7/10 complicated, and 6/10 non-functional), aim squarely for **5/10 in all three categories**.
-
 ## Fixed Inputs
 - `1_harness/01_project.md`
 - `1_harness/02_goals.md`
